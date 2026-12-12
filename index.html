@@ -929,7 +929,7 @@ body {
     <p id="hero-subtitle">快速访问所有自托管服务</p>
     <div class="search-box">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-      <input type="text" class="search-input" id="search-input" placeholder="搜索服务名称或描述..." autocomplete="off">
+      <input type="text" class="search-input" id="search-input" placeholder="搜索服务名称或描述..." autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" name="nav-search-nofill">
     </div>
   </section>
   <script>
@@ -1871,6 +1871,9 @@ function setSyncState(state) {
 
 async function initData() {
   // 第一步：立即从本地缓存加载，避免刷新时显示默认数据
+  searchQuery = '';
+  const _si = document.getElementById('search-input');
+  if (_si) _si.value = '';
   const localData = loadLocalData();
   data = localData;
   renderAll();
@@ -1974,6 +1977,8 @@ window.addEventListener('hashchange', router);
 
 // ===== 渲染 =====
 function renderAll() {
+  const _s = document.getElementById('search-input');
+  if (_s && _s.value !== searchQuery) _s.value = searchQuery;
   renderHome();
   if (isAdmin) renderAdmin();
 }
@@ -2248,6 +2253,10 @@ function renderCategoryBar() {
 
 function filterCategory(id) {
   currentCategory = id;
+  // 切换分类时清空搜索框，避免残留搜索词过滤卡片，造成"内容消失"的错觉
+  searchQuery = '';
+  const _s = document.getElementById('search-input');
+  if (_s) _s.value = '';
   renderCategoryBar();
   renderGrid();
 }
