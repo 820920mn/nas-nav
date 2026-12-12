@@ -936,7 +936,7 @@ body {
   // 立即从 localStorage 读取数据并更新页面，避免显示默认内容
   (function() {
     try {
-      var raw = localStorage.getItem('nas_nav_data');
+      var raw = localStorage.getItem('nas_nav_data_v3');
       if (raw) {
         var data = JSON.parse(raw);
         if (data.settings) {
@@ -1621,7 +1621,7 @@ body {
 
 <script>
 // ===== 常量与默认数据 =====
-const STORAGE_KEY = 'nas_nav_data';
+const STORAGE_KEY = 'nas_nav_data_v3';
 const GH_CONFIG_KEY = 'nas_nav_gh_config';
 const ADMIN_SESSION_KEY = 'nas_nav_admin_session';
 const GITHUB_CLIENT_ID = 'Ov23liaNJBn91MvLJXuk';
@@ -1879,24 +1879,12 @@ async function initData() {
   setSyncState('syncing');
   const result = await fetchDataFromGithub();
   if (result.ok && result.data) {
-    // 用关键字段比较数据是否真正变化，避免不必要的重新渲染
-    const localSig = (localData.links ? localData.links.length : 0) + '|' +
-                    (localData.categories ? localData.categories.length : 0) + '|' +
-                    (localData.settings ? localData.settings.title : '') + '|' +
-                    (localData.settings ? localData.settings.heroTitle : '');
-    const remoteSig = (result.data.links ? result.data.links.length : 0) + '|' +
-                     (result.data.categories ? result.data.categories.length : 0) + '|' +
-                     (result.data.settings ? result.data.settings.title : '') + '|' +
-                     (result.data.settings ? result.data.settings.heroTitle : '');
-
+    // 拉到最新数据后无条件重绘：缓存签名比较在只改图标/URL/描述时会漏判，导致界面停留在旧缓存
     data = result.data;
     fileSha = result.sha;
     saveLocalData();
     setSyncState('synced');
-    // 只有数据真正不同时才重新渲染，避免闪烁
-    if (localSig !== remoteSig) {
-      renderAll();
-    }
+    renderAll();
   } else if (result.ok && !result.data) {
     // 文件不存在，用默认数据
     data = JSON.parse(JSON.stringify(DEFAULT_DATA));
