@@ -1960,6 +1960,114 @@
       "categoryId": "nas_out",
       "category": "飞牛反代 · 外网",
       "sort": 21
+    },
+    {
+      "id": "bk181",
+      "name": "4K原盘免费下载",
+      "url": "https://pomo.mom/",
+      "icon": "4K",
+      "iconUrl": "",
+      "color": "#db2777",
+      "desc": "4K 原盘 · 免费影视资源下载",
+      "categoryId": "video",
+      "category": "视频",
+      "sort": 13
+    },
+    {
+      "id": "bk182",
+      "name": "Bangumi 番组计划",
+      "url": "https://bangumi.tv/",
+      "icon": "BG",
+      "iconUrl": "",
+      "color": "#db2777",
+      "desc": "动漫番组 · 条目追踪与评分",
+      "categoryId": "video",
+      "category": "视频",
+      "sort": 14
+    },
+    {
+      "id": "bk183",
+      "name": "懂片帝AI",
+      "url": "https://dongpian1.com/",
+      "icon": "懂",
+      "iconUrl": "",
+      "color": "#db2777",
+      "desc": "AI 找片 · 片单与播放",
+      "categoryId": "video",
+      "category": "视频",
+      "sort": 15
+    },
+    {
+      "id": "bk184",
+      "name": "Docker Hub - iptv",
+      "url": "https://hub.docker.com/r/akiralereal/iptv",
+      "icon": "DK",
+      "iconUrl": "",
+      "color": "#d97706",
+      "desc": "iptv 镜像 · Docker Hub 仓库",
+      "categoryId": "net",
+      "category": "网络相关",
+      "sort": 12
+    },
+    {
+      "id": "bk185",
+      "name": "DeepSeek 官网",
+      "url": "https://www.deepseek.com/",
+      "icon": "DS",
+      "iconUrl": "",
+      "color": "#0891b2",
+      "desc": "深度求索 · 大模型官方入口",
+      "categoryId": "soft",
+      "category": "软件",
+      "sort": 22
+    },
+    {
+      "id": "bk186",
+      "name": "Chicagoservers",
+      "url": "https://www.chicagoservers.org/login?language=chinese",
+      "icon": "CS",
+      "iconUrl": "",
+      "color": "#d97706",
+      "desc": "服务器商 · 账户登录",
+      "categoryId": "net",
+      "category": "网络相关",
+      "sort": 13
+    },
+    {
+      "id": "bk187",
+      "name": "Oracle 中国",
+      "url": "https://www.oracle.com/cn/cloud/sign-in.html",
+      "icon": "OR",
+      "iconUrl": "",
+      "color": "#d97706",
+      "desc": "甲骨文云 · 中国区登录",
+      "categoryId": "net",
+      "category": "网络相关",
+      "sort": 14
+    },
+    {
+      "id": "bk188",
+      "name": "NodeSeek",
+      "url": "https://nodeseek.cc/",
+      "icon": "NS",
+      "iconUrl": "",
+      "color": "#d97706",
+      "desc": "技术社区 · 节点与资源共享",
+      "categoryId": "net",
+      "category": "网络相关",
+      "sort": 15
+    },
+    {
+      "id": "bk189",
+      "name": "U2分享園",
+      "url": "https://u2.dmhy.org/index.php",
+      "icon": "U2",
+      "iconUrl": "",
+      "color": "#7c3aed",
+      "desc": "动漫花园 · 邀请码签到",
+      "categoryId": "sign",
+      "category": "PT 签到",
+      "sort": 11
     }
   ]
 }
