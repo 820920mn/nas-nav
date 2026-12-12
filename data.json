@@ -2068,6 +2068,30 @@
       "categoryId": "sign",
       "category": "PT 签到",
       "sort": 11
+    },
+    {
+      "id": "bk190",
+      "name": "qBittorrent · VPS",
+      "url": "https://qb.188805.xyz/",
+      "icon": "QB",
+      "iconUrl": "https://iconic.wgg.cc.cd:29292/icons/HD-Icons/border-radius/qbittorrent-1.png",
+      "color": "#059669",
+      "desc": "VPS 上的 qBittorrent · 远程做种",
+      "categoryId": "fn_out",
+      "category": "飞牛外网",
+      "sort": 2
+    },
+    {
+      "id": "bk191",
+      "name": "minfo · VPS",
+      "url": "https://minfo.188805.xyz/",
+      "icon": "MI",
+      "iconUrl": "https://iconic.wgg.cc.cd:29292/icons/HD-Icons/border-radius/netdata-1.png",
+      "color": "#059669",
+      "desc": "VPS 系统监控 · CPU/内存/磁盘",
+      "categoryId": "fn_out",
+      "category": "飞牛外网",
+      "sort": 3
     }
   ]
 }
