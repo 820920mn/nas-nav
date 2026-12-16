@@ -2091,6 +2091,17 @@
       "color": "#ffffff",
       "categoryId": "fn_out",
       "desc": "pt下载器，刷流"
+    },
+    {
+      "id": "id_mxpj9h1uac3r0",
+      "sort": 167,
+      "name": "好用斋",
+      "url": "https://haoyongzhai.com/lazybag",
+      "icon": "斋",
+      "iconUrl": "http://192.168.0.105:50560/icons/HD-Icons/border-radius/chanify-1.png",
+      "color": "#ffffff",
+      "categoryId": "net",
+      "desc": "好用斋 nas 教程  docker下载，布置"
     }
   ]
 }
